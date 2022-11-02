@@ -35,9 +35,9 @@ Cancle subscription for nearby drones.
 ```
 
 
-### Register to Nearby Fawn Rescues
+### Register to Nearby Rekari Action
 
-Using the following event you can enable your client receiving periodic updates about nearby fawn rescues.
+Using the following event you can enable your client receiving periodic updates about nearby rekari actions.
 In order to use this event the server must know your position by sending an event containing clients` position.
  
 ```json
@@ -47,13 +47,13 @@ In order to use this event the server must know your position by sending an even
 ```
 
 
-### Unregister from Nearby Fawn Rescue Events
+### Unregister from Nearby Rekari Action Events
 
-Cancle subscription for nearby rescues.
+Cancel subscription for nearby rescues.
  
 ```json
 {
- "type": "unregisterGetNearbyRescues"
+ "type": "unregisterGetNearbyRekariAction"
 }
 ```
 
@@ -71,6 +71,23 @@ Send client position to server. This position will never be stored on the databa
 }
 ```
 
+
+## Sever to Client Events
+
+### On new client connection
+
+Send clientID to client.
+ 
+```json
+{
+ "type": "welcome",
+ "clientID": CLIENT_ID
+}
+```
+
+### Rekari aktion user move
+
+...
 
 
 
